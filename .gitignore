@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[oc]
+build/
+data/
+dist/
+out/
+plan/
+wheels/
+*.egg-info
+.DS_Store
